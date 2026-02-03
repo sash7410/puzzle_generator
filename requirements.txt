@@ -1,0 +1,4 @@
+fastapi
+pydantic
+asyncio
+pytest>=7.0

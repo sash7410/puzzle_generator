@@ -1,0 +1,18 @@
+[tool.ruff]
+exclude = [
+  ".mypy_cache",
+  ".pytest_cache",
+  ".ruff_cache",
+  ".venv",
+  "main copy2.py",
+  "main_copy.py",
+  "src/main.py",
+]
+
+[tool.pylint.main]
+init-hook = "import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent / 'src'))"
+ignore-paths = [
+  "main copy2.py",
+  "main_copy.py",
+  "src/main.py",
+]
